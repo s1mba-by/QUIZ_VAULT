@@ -12,5 +12,5 @@ __Музыкальный раунд__
 4. [Бонд с кнопкой - Кухни - Летов](https://www.youtube.com/watch?v=CRhjsHiKfV4&list=RDCRhjsHiKfV4&start_radio=1)
 5. [Комната культуры - Поезда - Сплин](https://www.youtube.com/watch?v=myP7s0D6dfA&list=RDmyP7s0D6dfA&start_radio=1)
 6. [Юрий Шатунов - Седая ночь - Сектор Газа](https://www.youtube.com/watch?v=MoJvG1Ij6lo&list=RDMoJvG1Ij6lo&index=1)
-7. [Animal Джаzz - Три полоски - Курт Кобейн](https://www.youtube.com/watch?v=bWSe2ZbTl54&list=RDbWSe2ZbTl54&start_radio=1)
+7. [Animal Джаzz - Три полоски - Nirvana](https://www.youtube.com/watch?v=bWSe2ZbTl54&list=RDbWSe2ZbTl54&start_radio=1)
 
